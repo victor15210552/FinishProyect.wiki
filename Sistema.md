@@ -9,7 +9,7 @@ Con nuestro modelo integral de prevención deseamos impactar en la disminución 
 Sistema administrativo que facilite la gestión  de los registros del club mediante módulos personalizados y mantener el control dentro del club ya sea de los Niños y el Staff. Al igual que un modulo de control de entradas y salidas del club mediante un código. 
 
 ## Historias de Usuario:
-HU-1 Escribir Pensamientos.
+https://github.com/victor15210552/FinishProyect/issues/1[HU1 - Ingreso al sistema](https://github.com/victor15210552/FinishProyect/issues/1)
 HU-2 Leer Pensamientos Amigos.
 HU-3 Ingreso al Sistema.
 ## Integrantes:
