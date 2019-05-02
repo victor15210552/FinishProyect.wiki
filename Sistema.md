@@ -8,17 +8,17 @@ Con nuestro modelo integral de prevención deseamos impactar en la disminución 
 ## Descripción del Sistema
 Sistema administrativo que facilite la gestión  de los registros del club mediante módulos personalizados y mantener el control dentro del club ya sea de los Niños y el Staff. Al igual que un modulo de control de entradas y salidas del club mediante un código. 
 
-##Historias de Usuario:
+## Historias de Usuario:
 HU-1 Escribir Pensamientos.
 HU-2 Leer Pensamientos Amigos.
 HU-3 Ingreso al Sistema.
-##Integrantes:
+## Integrantes:
 Hernández Cervantes Edgar
 Hernández Hernández Cristian Nicolas
 Medina Guido David Adrian 
 Delgado Villareal Emmanuel 
-##Materia:
+## Materia:
 Gestión de Proyectos de Software.
 
-##Profesor:
+## Profesor:
 Josue Miguel Flores Parra.
