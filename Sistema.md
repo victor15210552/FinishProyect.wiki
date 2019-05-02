@@ -1,4 +1,4 @@
-#Proyecto: Club de Niños y Niñas 
+## Proyecto: Club de Niños y Niñas 
 ##  Nuestra Misión
 Inspirar y formar a niños, niñas y jóvenes, especialmente aquellos en circunstancias de desventaja, para que desarrollen su máximo potencial como ciudadanos productivos, responsables y comprometidos.
 
