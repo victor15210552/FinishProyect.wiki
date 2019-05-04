@@ -9,14 +9,25 @@ Con nuestro modelo integral de prevención deseamos impactar en la disminución 
 Sistema administrativo que facilite la gestión  de los registros del club mediante módulos personalizados y mantener el control dentro del club ya sea de los Niños y el Staff. Al igual que un modulo de control de entradas y salidas del club mediante un código. 
 
 ## Historias de Usuario:
-
-HU-2 Leer Pensamientos Amigos.
-HU-3 Ingreso al Sistema.
+H1.- Ingreso al sistema
+H2.- Modulo Registro Niño
+H3.- Modulo Modificación Niño
+H4.- Modulo Baja Niño
+H5.- Modulo Registro Staff
+H6.- Modulo Modificación Staff
+H7.- Modulo Baja Staff
+H8.- Modulo Reportes Niño
+H9.- Modulo Reportes Staff
+H10.- Modulo Control Entrada-Salida
+H11.- Modulo Busqueda Dinamica
 ## Integrantes:
+Delgado Villareal Emmanuel 
 Hernández Cervantes Edgar
 Hernández Hernández Cristian Nicolas
 Medina Guido David Adrian 
-Delgado Villareal Emmanuel 
+Sanchez Calderon Victor Angel
+
+
 ## Materia:
 Gestión de Proyectos de Software.
 
