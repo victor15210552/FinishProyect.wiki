@@ -32,4 +32,8 @@ Gestión de Proyectos de Software.
 
 ## Profesor:
 Josue Miguel Flores Parra.
-# Minuta
+# Minuta (spring review)
+Ocupamos seguir programando (diseño) primero la interfaz para evitar problemas de versiones
+Todas las historias de usuario funcionaron, sin embargo salio un bug en la revisión con el cliente, ocupamos volver a probar el demo antes de revisar con el cliente(Profesor Miguel Flores Parra)
+Agregar historias de usuario adicionales que incluyan el diseño
+Revisar que todos tengan el mismo framework para trabajar en visual estudio
