@@ -32,3 +32,4 @@ Gestión de Proyectos de Software.
 
 ## Profesor:
 Josue Miguel Flores Parra.
+# Minuta
