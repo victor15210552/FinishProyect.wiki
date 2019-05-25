@@ -17,7 +17,6 @@ Sistema administrativo que facilite la gestión  de los registros del club media
 * H6.- Modulo Modificación Staff
 * H7.- Modulo Baja Staff
 * H8.- Modulo Reportes Niño
-* H9.- Modulo Reportes Staff
 * H10.- Modulo Control Entrada-Salida
 * H11.- Modulo Busqueda Dinamica
 ## Integrantes:
